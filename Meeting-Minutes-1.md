@@ -42,22 +42,13 @@ working with.
  5. The team will be using Django as the core framework for building the 
 system. 
 
-# Action                
-Members               
-Create GitHub and Discord                 
-SA              
-Deadline 
-Create Trello                   
-01/07/2025 
-RK               
-01/07/2025 
-Select Programming Language: 
-(Python)  
-MT, RK, TH, SA, TT                
-Select Frameworks :(Django)  
-MT, RK, TH, SA, TT                
-05/07/2025 
-Meeting Minutes 1            
-05/07/2025    
-MT, TT                
-10/07/2025
+### Members
+
+| Task                         | Deadline     | Responsible Members       |
+|------------------------------|--------------|----------------------------|
+| Create GitHub and Discord    |              | SA                         |
+| Create Trello                | 01/07/2025   | RK                         |
+| Select Programming Language  | 01/07/2025   | MT, RK, TH, SA, TT         |
+| Select Frameworks (Django)   |              | MT, RK, TH, SA, TT         |
+| Meeting Minutes 1            | 05/07/2025   | MT, TT                     |
+| Next Meeting                 | 10/07/2025   |                            |
