@@ -5,11 +5,11 @@
 <h1><strong>Start Time:</strong> </h1>  9:30 pm 
 <h1><strong>End Time:</strong> </h1>   10:30 pm 
 <h1><u><strong>Decisions: </strong> </u></h1> 
-• The project topic is finalized as Clinic Management System. 
-• Found User story and features. 
-• The backend programming language will be Python, using the Django framework. 
-• The database system selected is SQLite/ MYSQL for development. 
-• The frontend will be built using Django Templates with optional support for 
+•       The project topic is finalized as Clinic Management System. 
+•       Found User story and features. 
+•       The backend programming language will be Python, using the Django framework. 
+•       The database system selected is SQLite/ MYSQL for development. 
+•       The frontend will be built using Django Templates with optional support for 
 Bootstrap. 
 • The UI must be user-friendly. 
 • Trello and Discord  will be used for task and progress management. 
