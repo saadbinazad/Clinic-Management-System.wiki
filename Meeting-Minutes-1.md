@@ -52,3 +52,4 @@ system.
 | Select Frameworks (Django)   |              | MT, RK, TH, SA, TT         |
 | Meeting Minutes 1            | 05/07/2025   | MT, TT                     |
 | Next Meeting                 | 10/07/2025   |                            |
+| Meeting Agenda               | 10/07/2025   |                            |
