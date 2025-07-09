@@ -1,6 +1,6 @@
 <h1><u><strong>Date/Location:</strong> </u></h1>
 
-`28 November 2023` `9:00 PM` `Discord`
+`7th July 2025` `9:30 PM` `to` `10:30 PM` `Discord`
 
 <h1><u><strong>Meeting Chair and Note Taker:</strong> </u></h1>
 
