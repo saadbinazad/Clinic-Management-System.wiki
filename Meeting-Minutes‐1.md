@@ -52,12 +52,12 @@
 
 ### Tasks
 
-| Task                         | Deadline     | Responsible Members       |
+| Task                         | Deadline     | Responsible Members        |
 |------------------------------|--------------|----------------------------|
-| Create GitHub and Discord    | 01/07/2025              | SA                         |
+| Create GitHub and Discord    | 01/07/2025   | SA                         |
 | Create Trello                | 01/07/2025   | RK                         |
 | Select Programming Language  | 01/07/2025   | MT, RK, TH, SA, TT         |
 | Select Frameworks (Django)   |              | MT, RK, TH, SA, TT         |
 | Meeting Minutes 1            | 05/07/2025   | MT, TT                     |
 | Next Meeting                 | 10/07/2025   |                            |
-| Meeting Agenda               | 10/07/2025   |                            |
+| Meeting Agenda               | 10/07/2025   | SA, RK                     |
