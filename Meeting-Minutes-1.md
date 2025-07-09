@@ -1,6 +1,6 @@
 <h1><u><strong>Date and Location:</strong> </u></h1> 
 `08-July-2025`   `Discord`
-Attendees: 
+<h1><u><strong>Attendees: </strong> </u></h1> 
 Mehjabin (MT), Saad (SA), Taha (TT), Tasnia (TH), Roktim (RK) 
 Start Time: 9:30 pm 
 End Time:  10:30 pm 
