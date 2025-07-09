@@ -1,4 +1,4 @@
- *<h1><u><strong>Date and Location:</strong> </u></h1> 
+<h1><u><strong>Date and Location:</strong> </u></h1> 
   `7th July 2025`  `Discord`
  <h1><u><strong>Attendees: </strong> </u></h1> 
   `Mehjabin (MT)` `Saad (SA)` `Taha (TT)` `Tasnia (TH)` `Roktim (RK)` 
@@ -42,7 +42,7 @@ working with.
  5. The team will be using Django as the core framework for building the 
 system. 
 
-### Members
+### Actions
 
 | Task                         | Deadline     | Responsible Members       |
 |------------------------------|--------------|----------------------------|
