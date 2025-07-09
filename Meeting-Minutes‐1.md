@@ -37,18 +37,16 @@
 
 <h1><u><strong>Action: </strong> </u></h1>
  
-    1. The team has chosen Python as the main programming language for the project. It's a powerful and flexible
+1.	The team has chosen Python as the main programming language for the project. It's a powerful and flexible option that everyone is comfortable working with. 
 
-       option that everyone is comfortable working with. 
+2.	The GitHub repository has already been set up .
 
-    2. The GitHub repository has already been set up .
- 
-    3. A Trello board has also been created. 
+3.	A Trello board has also been created. 
 
-    4. We’ll keep using Discord for daily chats and quick check-ins.
-  
-    5. The team will be using Django as the core framework for building the 
-       system. 
+4.	We’ll keep using Discord for daily chats and quick check-ins.
+
+5.	The team will be using Django as the core framework for building the system. 
+
 
 ### Tasks
 
