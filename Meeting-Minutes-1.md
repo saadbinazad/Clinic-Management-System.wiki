@@ -42,7 +42,7 @@ working with.
  5. The team will be using Django as the core framework for building the 
 system. 
 
-### Actions
+### Tasks
 
 | Task                         | Deadline     | Responsible Members       |
 |------------------------------|--------------|----------------------------|
