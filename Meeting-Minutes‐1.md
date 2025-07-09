@@ -14,25 +14,26 @@
  `10:30 pm` 
 <h1><u><strong>Decisions: </strong> </u></h1> 
 
-    •      The project topic is finalized as Clinic Management System.
- 
-    •      Found User story and features. 
+•	The project topic is finalized as Clinic Management System.
 
-    •      The backend programming language will be Python, using the Django framework. 
+•	Found User story and features. 
 
-    •      The database system selected is SQLite/ MYSQL for development. 
+•	The backend programming language will be Python, using the Django framework. 
 
-    •      The frontend will be built using Django Templates with optional support for Bootstrap. 
+•	The database system selected is SQLite/ MYSQL for development. 
 
-    •      The UI must be user-friendly. 
+•	The frontend will be built using Django Templates with optional support for Bootstrap. 
 
-    •      Trello and Discord  will be used for task and progress management.
- 
-    •      We will use GitHub to store and manage our code.
- 
-    •      All members must complete Django tutorials by the next meeting. 
+•	The UI must be user-friendly. 
 
-    •      TH will give  next meeting minutes. 
+•	Trello and Discord  will be used for task and progress management.
+
+•	We will use GitHub to store and manage our code.
+
+•	All members must complete Django tutorials by the next meeting. 
+
+•	TH will give  next meeting minutes. 
+
 
 <h1><u><strong>Action: </strong> </u></h1>
  
