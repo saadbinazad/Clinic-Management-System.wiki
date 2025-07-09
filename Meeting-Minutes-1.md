@@ -1,2 +1,46 @@
-#  Date and Location
-08-July-2025, Discord
+<h1><u><strong>Date and Location:</strong> </u></h1> 
+08-July-2025,   Discord 
+Attendees: 
+Mehjabin (MT), Saad (SA), Taha (TT), Tasnia (TH), Roktim (RK) 
+Start Time: 9:30 pm 
+End Time:  10:30 pm 
+Decisions 
+• The project topic is finalized as Clinic Management System. 
+• Found User story and features. 
+• The backend programming language will be Python, using the Django framework. 
+• The database system selected is SQLite/ MYSQL for development. 
+• The frontend will be built using Django Templates with optional support for 
+Bootstrap. 
+• The UI must be user-friendly. 
+• Trello and Discord  will be used for task and progress management. 
+• We will use GitHub to store and manage our code. 
+• All members must complete Django tutorials by the next meeting. 
+• TH will give  next meeting minutes. 
+Action 
+1. The team has chosen Python as the main programming language for the 
+project. It's a powerful and flexible option that everyone is comfortable 
+working with. 
+2. The GitHub repository has already been set up . 
+3. A Trello board has also been created. 
+4. We’ll keep using Discord for daily chats and quick check-ins.  
+5. The team will be using Django as the core framework for building the 
+system. 
+Action                
+Members               
+Create GitHub and Discord                 
+SA              
+Deadline 
+Create Trello                   
+01/07/2025 
+RK               
+01/07/2025 
+Select Programming Language: 
+(Python)  
+MT, RK, TH, SA, TT                
+Select Frameworks :(Django)  
+MT, RK, TH, SA, TT                
+05/07/2025 
+Meeting Minutes 1            
+05/07/2025    
+MT, TT                
+10/07/2025
