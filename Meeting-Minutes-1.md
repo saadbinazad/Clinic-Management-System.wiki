@@ -1,5 +1,5 @@
 <h1><u><strong>Date and Location:</strong> </u></h1> 
-`08-July-2025`   `Discord `
+`08-July-2025`   `Discord`
 Attendees: 
 Mehjabin (MT), Saad (SA), Taha (TT), Tasnia (TH), Roktim (RK) 
 Start Time: 9:30 pm 
