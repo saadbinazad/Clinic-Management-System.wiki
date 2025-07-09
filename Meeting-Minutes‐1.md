@@ -37,8 +37,8 @@
 
 <h1><u><strong>Action: </strong> </u></h1>
  
-    1. The team has chosen Python as the main programming language for the project. It's a powerful and flexible option that everyone is comfortable 
-       working with. 
+    1. The team has chosen Python as the main programming language for the project. It's a powerful and flexible
+       option that everyone is comfortable working with. 
 
     2. The GitHub repository has already been set up .
  
