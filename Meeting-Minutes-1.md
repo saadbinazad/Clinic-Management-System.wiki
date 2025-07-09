@@ -5,17 +5,17 @@
 <h1><strong>Start Time:</strong> </h1>  9:30 pm 
 <h1><strong>End Time:</strong> </h1>   10:30 pm 
 <h1><u><strong>Decisions: </strong> </u></h1> 
-•     *   The project topic is finalized as Clinic Management System. 
-* •       Found User story and features. 
-* •       The backend programming language will be Python, using the Django framework. 
-* •       The database system selected is SQLite/ MYSQL for development. 
-* •       The frontend will be built using Django Templates with optional support for 
-* Bootstrap. 
-• The UI must be user-friendly. 
-• Trello and Discord  will be used for task and progress management. 
-• We will use GitHub to store and manage our code. 
-• All members must complete Django tutorials by the next meeting. 
-• TH will give  next meeting minutes. 
+ •      The project topic is finalized as Clinic Management System. 
+ •      Found User story and features. 
+ •      The backend programming language will be Python, using the Django framework. 
+ •      The database system selected is SQLite/ MYSQL for development. 
+ •      The frontend will be built using Django Templates with optional support for 
+        Bootstrap. 
+ •      The UI must be user-friendly. 
+ •      Trello and Discord  will be used for task and progress management. 
+ •      We will use GitHub to store and manage our code. 
+ •      All members must complete Django tutorials by the next meeting. 
+ •      TH will give  next meeting minutes. 
 <h1><u><strong>Action: </strong> </u></h1> 
 1. The team has chosen Python as the main programming language for the 
 project. It's a powerful and flexible option that everyone is comfortable 
@@ -25,7 +25,7 @@ working with.
 4. We’ll keep using Discord for daily chats and quick check-ins.  
 5. The team will be using Django as the core framework for building the 
 system. 
-Action                
+# Action                
 Members               
 Create GitHub and Discord                 
 SA              
