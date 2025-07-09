@@ -56,6 +56,6 @@
 | Create Trello                | 01/07/2025   | RK                         |
 | Select Programming Language  | 01/07/2025   | MT, RK, TH, SA, TT         |
 | Select Frameworks (Django)   |              | MT, RK, TH, SA, TT         |
-| Meeting Minutes 1            | 05/07/2025   | MT, TT                     |
+| Meeting Minutes-1            | 05/07/2025   | MT, TT                     |
 | Next Meeting                 | 10/07/2025   |                            |
-| Meeting Agenda               | 10/07/2025   | SA, RK                     |
+| Meeting Agenda-1               | 10/07/2025   | SA, RK                     |
