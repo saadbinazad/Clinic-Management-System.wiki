@@ -4,7 +4,7 @@
 
 <h1><u><strong>Meeting Chair and Note Taker:</strong> </u></h1>
 
- `Sk. Saad Bin Azad Siam (SA)` `Mehedi Hassan Roktim (RK)` 
+ `chair: Sk. Saad Bin Azad Siam (SA)` `note-taker: Mehedi Hassan Roktim (RK)` 
 
 
 <h1><u><strong>Information Updates / Reminders:</strong> </u></h1>
