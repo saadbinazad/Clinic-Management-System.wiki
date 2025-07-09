@@ -1,9 +1,17 @@
 <h1><u><strong>Date and Location:</strong> </u></h1> 
+
   `7th July 2025`  `Discord`
+
  <h1><u><strong>Attendees: </strong> </u></h1> 
+
   `Mehjabin (MT)` `Saad (SA)` `Taha (TT)` `Tasnia (TH)` `Roktim (RK)` 
-<h1><u><strong>Start Time:</strong></u> </h1>  9:30 pm 
-<h1><u><strong>End Time:</strong> </u> </h1>   10:30 pm 
+
+<h1><u><strong>Start Time:</strong></u> </h1> 
+
+ `9:30 pm` 
+<h1><u><strong>End Time:</strong> </u> </h1>  
+
+ `10:30 pm` 
 <h1><u><strong>Decisions: </strong> </u></h1> 
 
  •      The project topic is finalized as Clinic Management System.
