@@ -54,7 +54,7 @@ system.
 
 | Task                         | Deadline     | Responsible Members       |
 |------------------------------|--------------|----------------------------|
-| Create GitHub and Discord    |              | SA                         |
+| Create GitHub and Discord    | 01/07/2025              | SA                         |
 | Create Trello                | 01/07/2025   | RK                         |
 | Select Programming Language  | 01/07/2025   | MT, RK, TH, SA, TT         |
 | Select Frameworks (Django)   |              | MT, RK, TH, SA, TT         |
