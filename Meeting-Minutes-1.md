@@ -16,7 +16,7 @@ Bootstrap.
 • We will use GitHub to store and manage our code. 
 • All members must complete Django tutorials by the next meeting. 
 • TH will give  next meeting minutes. 
-Action 
+<h1><u><strong>Action: </strong> </u></h1> 
 1. The team has chosen Python as the main programming language for the 
 project. It's a powerful and flexible option that everyone is comfortable 
 working with. 
