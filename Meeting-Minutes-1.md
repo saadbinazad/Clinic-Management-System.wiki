@@ -4,7 +4,7 @@
 `Mehjabin (MT)` `Saad (SA)` `Taha (TT)` `Tasnia (TH)` `Roktim (RK)` 
 <h1><strong>Start Time:</strong> </h1>  9:30 pm 
 <h1><strong>End Time:</strong> </h1>   10:30 pm 
-Decisions 
+<h1><u><strong>Decisions: </strong> </u></h1> 
 • The project topic is finalized as Clinic Management System. 
 • Found User story and features. 
 • The backend programming language will be Python, using the Django framework. 
