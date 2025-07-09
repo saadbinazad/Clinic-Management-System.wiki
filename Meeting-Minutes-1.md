@@ -1,4 +1,4 @@
-* <h1><u><strong>Date and Location:</strong> </u></h1> 
+<h1><u><strong>Date and Location:</strong> </u></h1> 
 `08-July-2025`  `Discord`
 <h1><u><strong>Attendees: </strong> </u></h1> 
 `Mehjabin (MT)` `Saad (SA)` `Taha (TT)` `Tasnia (TH)` `Roktim (RK)` 
