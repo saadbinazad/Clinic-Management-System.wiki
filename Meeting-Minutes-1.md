@@ -1,16 +1,16 @@
-<h1><u><strong>Date and Location:</strong> </u></h1> 
+* <h1><u><strong>Date and Location:</strong> </u></h1> 
 `08-July-2025`  `Discord`
 <h1><u><strong>Attendees: </strong> </u></h1> 
 `Mehjabin (MT)` `Saad (SA)` `Taha (TT)` `Tasnia (TH)` `Roktim (RK)` 
 <h1><strong>Start Time:</strong> </h1>  9:30 pm 
 <h1><strong>End Time:</strong> </h1>   10:30 pm 
 <h1><u><strong>Decisions: </strong> </u></h1> 
-•       The project topic is finalized as Clinic Management System. 
-•       Found User story and features. 
-•       The backend programming language will be Python, using the Django framework. 
-•       The database system selected is SQLite/ MYSQL for development. 
-•       The frontend will be built using Django Templates with optional support for 
-Bootstrap. 
+•     *   The project topic is finalized as Clinic Management System. 
+* •       Found User story and features. 
+* •       The backend programming language will be Python, using the Django framework. 
+* •       The database system selected is SQLite/ MYSQL for development. 
+* •       The frontend will be built using Django Templates with optional support for 
+* Bootstrap. 
 • The UI must be user-friendly. 
 • Trello and Discord  will be used for task and progress management. 
 • We will use GitHub to store and manage our code. 
