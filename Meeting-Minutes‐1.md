@@ -59,5 +59,5 @@
 | Meeting Minutes-1            | 10/07/2025   | MT, TT                     |
 | Documentation Tool:  Sphinx  | 13/07/2025   | RK                         |
 | Documentation Tool:   pdoc   | 13/07/2025   | SA                         |
-| Next Meeting                 | 13/07/2025   |                            |
+| Next Meeting                 | 13/07/2025   |    ALL                     |
 | Meeting Agenda-1             | 10/07/2025   | SA, RK                     |
