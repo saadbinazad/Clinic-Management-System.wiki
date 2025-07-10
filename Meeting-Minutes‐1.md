@@ -55,9 +55,9 @@
 | Create GitHub and Discord    | 01/07/2025   | SA                         |
 | Create Trello                | 01/07/2025   | RK                         |
 | Select Programming Language  | 01/07/2025   | MT, RK, TH, SA, TT         |
-| Select Frameworks (Django)   |              | MT, RK, TH, SA, TT         |
-| Meeting Minutes-1            | 05/07/2025   | MT, TT                     |
-| Documentation Tool:  Sphinx          | 13/07/2025   | RK                     |
-| Documentation Tool:   pdoc          | 13/07/2025   | SA                     |
-| Next Meeting                 | 10/07/2025   |                            |
-| Meeting Agenda-1               | 10/07/2025   | SA, RK                     |
+| Select Frameworks (Django)   |07/07/2025    | MT, RK, TH, SA, TT         |
+| Meeting Minutes-1            | 10/07/2025   | MT, TT                     |
+| Documentation Tool:  Sphinx  | 13/07/2025   | RK                         |
+| Documentation Tool:   pdoc   | 13/07/2025   | SA                         |
+| Next Meeting                 | 13/07/2025   |                            |
+| Meeting Agenda-1             | 10/07/2025   | SA, RK                     |
