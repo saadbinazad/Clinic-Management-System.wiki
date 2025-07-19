@@ -95,7 +95,7 @@
 
 
 
-
+<h1 align="center"><u><strong>Coding Standard</strong></u></h1>
 
 <h1><u><strong>Consistency</strong></u></h1>
 
@@ -114,10 +114,10 @@ appointments, etc.
 
 <h1><u><strong>Variables</strong></u></h1>
 
- Use snake_case for variable names.
+● Use snake_case for variable names.
 
 
- The name should clearly tell what it stores.
+● The name should clearly tell what it stores.
 
 
 <h1><u><strong>Good:</strong></u></h1>
@@ -136,7 +136,7 @@ appointments, etc.
 
 <h1><u><strong>Constants</strong></u></h1>
 
-Constants use ALL_CAPS.
+● Constants use ALL_CAPS.
 
 <h1><u><strong>Example:</strong></u></h1>
 
@@ -147,10 +147,10 @@ Constants use ALL_CAPS.
 <h1><u><strong>Functions</strong></u></h1>
 
 
-Use snake_case.
+● Use snake_case.
 
 
-The function name should sound like what it does.
+● The function name should sound like what it does.
 
 
 <h1><u><strong>Example:</strong></u></h1>
@@ -160,10 +160,10 @@ The function name should sound like what it does.
 
 <h1><u><strong>Classes</strong></u></h1>
 
-Use CamelCase.
+● Use CamelCase.
 
 
-Class names should be nouns, like objects/entities in the hospital.
+● Class names should be nouns, like objects/entities in the hospital.
 
 <h1><u><strong>Example:</strong></u></h1>
 
@@ -171,10 +171,10 @@ Class names should be nouns, like objects/entities in the hospital.
 
 <h1><u><strong>Modules and packages</strong></u></h1>
 
-Use lowercase names.
+● Use lowercase names.
 
 
-Avoid underscores when possible.
+● Avoid underscores when possible.
 
 <h1><u><strong>Example:</strong></u></h1>
 
@@ -184,10 +184,10 @@ Avoid underscores when possible.
 <h1><u><strong>Comments & Docstrings</strong></u></h1>
 
 
-Write docstrings for all functions and classes.
+● Write docstrings for all functions and classes.
 
 
-Use comments to explain “why”, not just “what”.
+● Use comments to explain “why”, not just “what”.
 
 <h1><u><strong>Example:</strong></u></h1>
 
@@ -198,10 +198,10 @@ Use comments to explain “why”, not just “what”.
 <h1><u><strong>Identation & Formating</strong></u></h1>
 
 
-Use 4 spaces per indent (not tabs).
+● Use 4 spaces per indent (not tabs).
 
 
-Keep lines ≤ 79 characters.
+● Keep lines ≤ 79 characters.
 
 
 
@@ -214,10 +214,10 @@ Keep lines ≤ 79 characters.
 
 <h1><u><strong>Error Handling</strong></u></h1>
 
-Always handle possible exceptions using try-except.
+● Always handle possible exceptions using try-except.
 
 
-Be specific with error types.
+● Be specific with error types.
 
 
 <h1><u><strong>Example:</strong></u></h1>
@@ -228,16 +228,16 @@ Be specific with error types.
 <h1><u><strong>Import Structure</strong></u></h1>
 
 
-Group in this order:
+● Group in this order:
 
 
-Standard libraries
+ 1. Standard libraries
 
 
-Third-party libraries
+ 2. Third-party libraries
 
 
-Your own modules
+ 3. Your own modules
 
 
 <h1><u><strong>Example:</strong></u></h1>
@@ -248,7 +248,7 @@ Your own modules
 
 <h1><u><strong>Example:</strong></u></h1>
 
-Always sanitize user input to avoid injection attacks or crashes.
+● Always sanitize user input to avoid injection attacks or crashes.
 
 
 <h1><u><strong>Example:</strong></u></h1>
@@ -258,7 +258,7 @@ Always sanitize user input to avoid injection attacks or crashes.
 <h1><u><strong>URL Naming(for web-based systems)</strong></u></h1>
 
 
-Use lowercase with hyphens.
+● Use lowercase with hyphens.
 
 
 <h1><u><strong>Example:</strong></u></h1>
@@ -269,10 +269,10 @@ Use lowercase with hyphens.
 
 <h1><u><strong>Code Readability</strong></u></h1>
 
-Break big tasks into smaller functions.
+● Break big tasks into smaller functions.
 
 
-Use meaningful names everywhere.
+● Use meaningful names everywhere.
 
 
 <h1><u><strong>Example:</strong></u></h1>
@@ -283,7 +283,7 @@ Use meaningful names everywhere.
 
 <h1><u><strong>Reusability</strong></u></h1>
 
-Don’t repeat code — make reusable functions.
+● Don’t repeat code — make reusable functions.
 
 
 <h1><u><strong>Example:</strong></u></h1>
@@ -293,7 +293,7 @@ Don’t repeat code — make reusable functions.
 
 <h1><u><strong>Testing</strong></u></h1>
 
-Write tests using unittest or pytest.
+● Write tests using unittest or pytest.
 
 <h1><u><strong>Example:</strong></u></h1>
 
