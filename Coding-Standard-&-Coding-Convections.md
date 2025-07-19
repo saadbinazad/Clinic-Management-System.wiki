@@ -1,3 +1,76 @@
+# Naming Conventions
+
+---
+
+## 1. General Naming :
+
+- Use meaningful and concise names.
+- Avoid generic, vague, or overly long names.
+- If using CamelCase, capitalize all letters of the abbreviation (e.g. `HTTPServer`, `XMLParser`)
+
+---
+
+## 2. Packages and Modules :
+
+- Use lowercase.
+- Use underscores to separate multiple words.
+
+---
+
+## 2. Classes :
+
+- Use PascalCase (Each Word Starts with a Capital).
+- If it's a model, end the class name with `Model`.
+- If it's a form, end the class name with `Form` (use camelCase).
+- **Class attribute**:  
+  - Prefix with `m_` (for model fields)  
+  - Prefix with `f_` (for form fields)
+
+---
+
+## 3. Variables :
+
+- Use snake_case (lowercase words separated by underscores).
+- Use a single underscore `_` at the beginning for non-public (internal) variables.
+
+---
+
+## 5. Methods :
+
+- Use lowercase or snake_case.
+- Prefix non-public methods with `_`.
+
+---
+
+## 6. Method Arguments :
+
+- Always use `self` as the first argument in instance methods.
+
+---
+
+## 7. Functions :
+
+- Use lowercase or snake_case for function names.
+
+---
+
+## 7. Constants :
+
+- Use uppercase letters for constants.
+- Use underscore to separate multiple words.
+
+---
+
+## 9. Specific Names Rules :
+
+Follow specific naming patterns to improve clarity and consistency:
+
+- **Boolean Variables or Methods**: Start names with `is`, `has`, or `can`
+- **Collections**: Use plural names for lists or sets
+- **Count Variables**: Start names with `n` to show it's a number or count
+
+
+
 <h1 align="center"><u><strong>Code Layout</strong></u></h1>
 
 
