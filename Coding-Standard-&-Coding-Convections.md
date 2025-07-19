@@ -4,9 +4,12 @@
 <h1><u><strong>1. Indentation </strong> </u></h1>
 
 • Python uses indentation to define code blocks. 
+
 • Use 4 spaces per indentation level
 
 Right:
+<img width="481" height="177" alt="image" src="https://github.com/user-attachments/assets/0d3c1804-e809-42ab-a4f2-8ca5ac9fbc8b" />
+
  
 
 Wrong: 
