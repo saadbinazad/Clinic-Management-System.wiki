@@ -6,6 +6,17 @@
 
 - Use meaningful and concise names.
 - Avoid generic, vague, or overly long names.
+```python
+# Bad
+data_structure = []
+my_list = []
+dictionary_for_the_purpose_of_storing_data = {}
+
+# Good
+user_profile = {"name": "Alice", "age": 25}
+menu_options = ["Home", "About", "Contact"]
+word_definitions = {"Python": "A programming language"}
+```
 - If using CamelCase, capitalize all letters of the abbreviation (e.g. `HTTPServer`, `XMLParser`)
 
 ---
@@ -14,6 +25,11 @@
 
 - Use lowercase.
 - Use underscores to separate multiple words.
+```python
+# Correct
+import data_cleaner
+import report_generator
+```
 
 ---
 
@@ -25,6 +41,16 @@
 - **Class attribute**:  
   - Prefix with `m_` (for model fields)  
   - Prefix with `f_` (for form fields)
+```python
+#correct
+class UserModel:
+    def __init__(self, user_id):
+        self.m_userId = user_id
+
+class loginForm:
+    def __init__(self, email):
+        self.f_email = email
+```
 
 ---
 
@@ -32,6 +58,13 @@
 
 - Use snake_case (lowercase words separated by underscores).
 - Use a single underscore `_` at the beginning for non-public (internal) variables.
+```python
+# Correct
+student_id = 123
+exam_score = 90
+_temp_value = 5  # internal use only
+
+```
 
 ---
 
@@ -39,25 +72,47 @@
 
 - Use lowercase or snake_case.
 - Prefix non-public methods with `_`.
+```python
+# Good
+def calculate_total():
+    pass
 
+def _fetch_internal_data():
+    pass
+```
 ---
 
 ## 6. Method Arguments :
 
 - Always use `self` as the first argument in instance methods.
-
+```python
+class Student:
+    def set_name(self, name):
+        self.name = name
+```
 ---
 
 ## 7. Functions :
 
 - Use lowercase or snake_case for function names.
+```python
+def calculate_total():
+    pass
 
+def login_user():
+    pass
+```
 ---
 
 ## 7. Constants :
 
 - Use uppercase letters for constants.
 - Use underscore to separate multiple words.
+```python
+# Correct
+MAX_USERS = 100
+DEFAULT_TIMEOUT = 30
+```
 
 ---
 
@@ -66,8 +121,21 @@
 Follow specific naming patterns to improve clarity and consistency:
 
 - **Boolean Variables or Methods**: Start names with `is`, `has`, or `can`
+```python
+is_logged_in = True
+has_permission = False
+can_submit = True
+```
 - **Collections**: Use plural names for lists or sets
+```python
+users = ["admin", "editor", "viewer"]
+orders = [101, 102, 103]
+```
 - **Count Variables**: Start names with `n` to show it's a number or count
+```python
+n_users = len(users)
+n_orders = 3
+```
 
 
 
