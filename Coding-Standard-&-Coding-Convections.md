@@ -1,4 +1,4 @@
-# Naming Conventions
+<h1 align="center"><u><strong>Naming Convention </strong></u></h1>
 
 ---
 
