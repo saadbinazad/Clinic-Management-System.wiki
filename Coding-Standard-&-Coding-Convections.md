@@ -1,4 +1,5 @@
-<h1><u><strong>                         Code Layout               </strong> </u></h1>    
+<h1 style="text-align: center;"><u><strong>Code Layout</strong></u></h1>
+
 <h1><u><strong>1. Indentation </strong> </u></h1>
 
 • Python uses indentation to define code blocks. 
