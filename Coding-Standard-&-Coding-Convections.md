@@ -1,144 +1,3 @@
-# Naming Conventions
-
----
-
-## 1. General Naming :
-
-- Use meaningful and concise names.
-- Avoid generic, vague, or overly long names.
-```python
-# Bad
-data_structure = []
-my_list = []
-dictionary_for_the_purpose_of_storing_data = {}
-
-# Good
-user_profile = {"name": "Alice", "age": 25}
-menu_options = ["Home", "About", "Contact"]
-word_definitions = {"Python": "A programming language"}
-```
-- If using CamelCase, capitalize all letters of the abbreviation (e.g. `HTTPServer`, `XMLParser`)
-
----
-
-## 2. Packages and Modules :
-
-- Use lowercase.
-- Use underscores to separate multiple words.
-```python
-# Correct
-import data_cleaner
-import report_generator
-```
-
----
-
-## 2. Classes :
-
-- Use PascalCase (Each Word Starts with a Capital).
-- If it's a model, end the class name with `Model`.
-- If it's a form, end the class name with `Form` (use camelCase).
-- **Class attribute**:  
-  - Prefix with `m_` (for model fields)  
-  - Prefix with `f_` (for form fields)
-```python
-#correct
-class UserModel:
-    def __init__(self, user_id):
-        self.m_userId = user_id
-
-class loginForm:
-    def __init__(self, email):
-        self.f_email = email
-```
-
----
-
-## 3. Variables :
-
-- Use snake_case (lowercase words separated by underscores).
-- Use a single underscore `_` at the beginning for non-public (internal) variables.
-```python
-# Correct
-student_id = 123
-exam_score = 90
-_temp_value = 5  # internal use only
-
-```
-
----
-
-## 5. Methods :
-
-- Use lowercase or snake_case.
-- Prefix non-public methods with `_`.
-```python
-# Good
-def calculate_total():
-    pass
-
-def _fetch_internal_data():
-    pass
-```
----
-
-## 6. Method Arguments :
-
-- Always use `self` as the first argument in instance methods.
-```python
-class Student:
-    def set_name(self, name):
-        self.name = name
-```
----
-
-## 7. Functions :
-
-- Use lowercase or snake_case for function names.
-```python
-def calculate_total():
-    pass
-
-def login_user():
-    pass
-```
----
-
-## 7. Constants :
-
-- Use uppercase letters for constants.
-- Use underscore to separate multiple words.
-```python
-# Correct
-MAX_USERS = 100
-DEFAULT_TIMEOUT = 30
-```
-
----
-
-## 9. Specific Names Rules :
-
-Follow specific naming patterns to improve clarity and consistency:
-
-- **Boolean Variables or Methods**: Start names with `is`, `has`, or `can`
-```python
-is_logged_in = True
-has_permission = False
-can_submit = True
-```
-- **Collections**: Use plural names for lists or sets
-```python
-users = ["admin", "editor", "viewer"]
-orders = [101, 102, 103]
-```
-- **Count Variables**: Start names with `n` to show it's a number or count
-```python
-n_users = len(users)
-n_orders = 3
-```
-
-
-
 <h1 align="center"><u><strong>Code Layout</strong></u></h1>
 
 
@@ -166,7 +25,7 @@ n_orders = 3
 
 • One import per line. 
 
-<strong>Right: </strong>
+<strong>Right: </strong>> 
 
 <img width="648" height="330" alt="image" src="https://github.com/user-attachments/assets/9902790d-ba1f-41b1-9368-c461d9f39d84" />
 
@@ -236,4 +95,207 @@ n_orders = 3
 
 
 
+
+
+<h1><u><strong>Consistency</strong></u></h1>
+
+● Maintain a uniform structure in file organization, indentation, spacing, and
+naming.
+
+● Follow a consistent approach across all modules like patient records, billing,
+appointments, etc.
+
+<h1><u><strong>Example:</strong></u></h1>
+
+<img width="460" height="101" alt="Screenshot 2025-07-19 192825" src="https://github.com/user-attachments/assets/3e45108a-4c65-4eb2-82f8-bfdb95b79805" />
+
+
+<h1><u><strong>Naming Constant</strong></u></h1>
+
+<h1><u><strong>Variables</strong></u></h1>
+
+ Use snake_case for variable names.
+
+
+ The name should clearly tell what it stores.
+
+
+<h1><u><strong>Good:</strong></u></h1>
+
+
+<img width="333" height="85" alt="Screenshot 2025-07-19 194013" src="https://github.com/user-attachments/assets/ae3bc1c4-af89-4a6c-907b-2ab341b43b57" />
+
+
+
+<h1><u><strong>Bad:</strong></u></h1>
+
+
+
+<img width="352" height="44" alt="Screenshot 2025-07-19 194118" src="https://github.com/user-attachments/assets/0de25d46-1729-402b-9b9e-171faffb60a1" />
+
+
+<h1><u><strong>Constants</strong></u></h1>
+
+Constants use ALL_CAPS.
+
+<h1><u><strong>Example:</strong></u></h1>
+
+
+
+<img width="423" height="52" alt="Screenshot 2025-07-19 194352" src="https://github.com/user-attachments/assets/f6082dda-49b4-4db2-b465-cc24622e3386" />
+
+<h1><u><strong>Functions</strong></u></h1>
+
+
+Use snake_case.
+
+
+The function name should sound like what it does.
+
+
+<h1><u><strong>Example:</strong></u></h1>
+
+
+<img width="352" height="110" alt="Screenshot 2025-07-19 194721" src="https://github.com/user-attachments/assets/0e16c501-348b-409a-8a0b-170008b1e135" />
+
+<h1><u><strong>Classes</strong></u></h1>
+
+Use CamelCase.
+
+
+Class names should be nouns, like objects/entities in the hospital.
+
+<h1><u><strong>Example:</strong></u></h1>
+
+<img width="364" height="119" alt="Screenshot 2025-07-19 195026" src="https://github.com/user-attachments/assets/e29e3a93-7189-43c6-8cc3-4c0f14e52abe" />
+
+<h1><u><strong>Modules and packages</strong></u></h1>
+
+Use lowercase names.
+
+
+Avoid underscores when possible.
+
+<h1><u><strong>Example:</strong></u></h1>
+
+
+<img width="283" height="43" alt="Screenshot 2025-07-19 203633" src="https://github.com/user-attachments/assets/d5999a77-2dc8-4302-9f2a-f122ea36996d" />
+
+<h1><u><strong>Comments & Docstrings</strong></u></h1>
+
+
+Write docstrings for all functions and classes.
+
+
+Use comments to explain “why”, not just “what”.
+
+<h1><u><strong>Example:</strong></u></h1>
+
+
+
+<img width="598" height="274" alt="Screenshot 2025-07-19 195813" src="https://github.com/user-attachments/assets/b822ed8b-60be-40cc-ae36-23676c404059" />
+
+<h1><u><strong>Identation & Formating</strong></u></h1>
+
+
+Use 4 spaces per indent (not tabs).
+
+
+Keep lines ≤ 79 characters.
+
+
+
+<h1><u><strong>Example:</strong></u></h1>
+
+
+
+<img width="514" height="106" alt="Screenshot 2025-07-19 200023" src="https://github.com/user-attachments/assets/df63fd09-d211-47ea-b915-ce8ce2277ffc" />
+
+
+<h1><u><strong>Error Handling</strong></u></h1>
+
+Always handle possible exceptions using try-except.
+
+
+Be specific with error types.
+
+
+<h1><u><strong>Example:</strong></u></h1>
+
+<img width="489" height="134" alt="Screenshot 2025-07-19 200219" src="https://github.com/user-attachments/assets/c609a2fa-f580-49e7-8ef0-2741a0e7273f" />
+
+
+<h1><u><strong>Import Structure</strong></u></h1>
+
+
+Group in this order:
+
+
+Standard libraries
+
+
+Third-party libraries
+
+
+Your own modules
+
+
+<h1><u><strong>Example:</strong></u></h1>
+
+
+<img width="488" height="166" alt="Screenshot 2025-07-19 200843" src="https://github.com/user-attachments/assets/199045c9-38fb-4cf5-a8f1-a4674ef944e7" />
+
+
+<h1><u><strong>Example:</strong></u></h1>
+
+Always sanitize user input to avoid injection attacks or crashes.
+
+
+<h1><u><strong>Example:</strong></u></h1>
+
+<img width="610" height="77" alt="Screenshot 2025-07-19 201006" src="https://github.com/user-attachments/assets/ece15724-7533-409c-ab18-89db8c363d06" />
+
+<h1><u><strong>URL Naming(for web-based systems)</strong></u></h1>
+
+
+Use lowercase with hyphens.
+
+
+<h1><u><strong>Example:</strong></u></h1>
+
+
+<img width="363" height="37" alt="Screenshot 2025-07-19 202358" src="https://github.com/user-attachments/assets/de9156ed-241f-431c-b67f-4dbbcaba221e" />
+
+
+<h1><u><strong>Code Readability</strong></u></h1>
+
+Break big tasks into smaller functions.
+
+
+Use meaningful names everywhere.
+
+
+<h1><u><strong>Example:</strong></u></h1>
+
+
+<img width="471" height="124" alt="Screenshot 2025-07-19 202514" src="https://github.com/user-attachments/assets/f50685a4-0acd-4530-a539-a3699e3671b7" />
+
+
+<h1><u><strong>Reusability</strong></u></h1>
+
+Don’t repeat code — make reusable functions.
+
+
+<h1><u><strong>Example:</strong></u></h1>
+
+<img width="303" height="125" alt="Screenshot 2025-07-19 202634" src="https://github.com/user-attachments/assets/f3b1cae7-9a72-4fdb-9ff0-e6331ddd7935" />
+
+
+<h1><u><strong>Testing</strong></u></h1>
+
+Write tests using unittest or pytest.
+
+<h1><u><strong>Example:</strong></u></h1>
+
+<img width="568" height="139" alt="Screenshot 2025-07-19 202742" src="https://github.com/user-attachments/assets/4f0895fc-b83a-4d89-aaad-c568bfa5070e" />
 
