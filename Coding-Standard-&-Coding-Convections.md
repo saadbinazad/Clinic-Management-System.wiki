@@ -33,4 +33,11 @@
 
 <img width="698" height="177" alt="image" src="https://github.com/user-attachments/assets/c102b168-ebfc-4bcc-91a5-ad64be350381" />
 
+<h1><u><strong> 3. Blank Lines </strong></u></h1>
+
+•2 blank lines between top-level functions and classes.
+
+•1 blank line between methods inside a class.
+
+
 
