@@ -68,6 +68,31 @@
 <img width="300" height="92" alt="image" src="https://github.com/user-attachments/assets/b5c30aaa-4f40-46c6-863b-276c0085ceb3" />
 
 
+<h1><u><strong> 6. Function and Variable Naming </strong></u></h1>
+
+•Use snake_case for functions and variables.
+
+•Use CamelCase for class names.
+
+<img width="423" height="156" alt="image" src="https://github.com/user-attachments/assets/b9499dd7-e9b2-43f7-b5bb-ba2e430604a3" />
+
+<h1><u><strong>7. Main Block Layout</strong></u></h1>
+
+•Use this to prevent code from running on import.
+
+<img width="442" height="172" alt="image" src="https://github.com/user-attachments/assets/cce675fd-6537-455f-9878-bf1236fe25b6" />
+
+<h1><u><strong>8. Correct Way to Write a Multi-line Dictionary </strong></u></h1>
+
+<strong>Right:</strong> 
+
+<img width="645" height="281" alt="image" src="https://github.com/user-attachments/assets/df96e54d-1eb7-4032-9af6-d09571b2caa6" />
+
+<strong>Wrong: </strong>
+
+<img width="642" height="194" alt="image" src="https://github.com/user-attachments/assets/97e77c9b-baca-4f94-ad55-7da430772533" />
+
+
 
 
 
