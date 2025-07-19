@@ -48,6 +48,26 @@
 
 •Use \ or parentheses for long expressions.
 
+<strong>Right:</strong> 
+
+<img width="809" height="298" alt="image" src="https://github.com/user-attachments/assets/ec19ea01-9485-43b9-bfd0-7e45990ea5e7" />
+
+
+<strong>Wrong: </strong>
+
+<img width="975" height="168" alt="image" src="https://github.com/user-attachments/assets/d1658aac-93d4-4c15-9ad4-08818a1f71fe" />
+
+<h1><u><strong> 5. Spaces in Expressions  </strong></u></h1>
+
+<strong>Right:</strong> 
+
+<img width="273" height="89" alt="image" src="https://github.com/user-attachments/assets/8dcc41be-ed0d-4873-9893-fda937956c4f" />
+
+<strong>Wrong: </strong>
+
+<img width="300" height="92" alt="image" src="https://github.com/user-attachments/assets/b5c30aaa-4f40-46c6-863b-276c0085ceb3" />
+
+
 
 
 
