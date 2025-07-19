@@ -105,7 +105,7 @@ naming.
 ● Follow a consistent approach across all modules like patient records, billing,
 appointments, etc.
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 <img width="460" height="101" alt="Screenshot 2025-07-19 192825" src="https://github.com/user-attachments/assets/3e45108a-4c65-4eb2-82f8-bfdb95b79805" />
 
@@ -119,15 +119,14 @@ appointments, etc.
 
 ● The name should clearly tell what it stores.
 
-
-<h1><u><strong>Good:</strong></u></h1>
+<strong>Good:</strong>
 
 
 <img width="333" height="85" alt="Screenshot 2025-07-19 194013" src="https://github.com/user-attachments/assets/ae3bc1c4-af89-4a6c-907b-2ab341b43b57" />
 
 
 
-<h1><u><strong>Bad:</strong></u></h1>
+<strong>Bad:</strong>
 
 
 
@@ -138,7 +137,7 @@ appointments, etc.
 
 ● Constants use ALL_CAPS.
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 
 
@@ -153,7 +152,7 @@ appointments, etc.
 ● The function name should sound like what it does.
 
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 
 <img width="352" height="110" alt="Screenshot 2025-07-19 194721" src="https://github.com/user-attachments/assets/0e16c501-348b-409a-8a0b-170008b1e135" />
@@ -165,7 +164,7 @@ appointments, etc.
 
 ● Class names should be nouns, like objects/entities in the hospital.
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 <img width="364" height="119" alt="Screenshot 2025-07-19 195026" src="https://github.com/user-attachments/assets/e29e3a93-7189-43c6-8cc3-4c0f14e52abe" />
 
@@ -176,7 +175,7 @@ appointments, etc.
 
 ● Avoid underscores when possible.
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 
 <img width="283" height="43" alt="Screenshot 2025-07-19 203633" src="https://github.com/user-attachments/assets/d5999a77-2dc8-4302-9f2a-f122ea36996d" />
@@ -189,7 +188,7 @@ appointments, etc.
 
 ● Use comments to explain “why”, not just “what”.
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 
 
@@ -205,7 +204,7 @@ appointments, etc.
 
 
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 
 
@@ -220,7 +219,7 @@ appointments, etc.
 ● Be specific with error types.
 
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 <img width="489" height="134" alt="Screenshot 2025-07-19 200219" src="https://github.com/user-attachments/assets/c609a2fa-f580-49e7-8ef0-2741a0e7273f" />
 
@@ -240,18 +239,18 @@ appointments, etc.
  3. Your own modules
 
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 
 <img width="488" height="166" alt="Screenshot 2025-07-19 200843" src="https://github.com/user-attachments/assets/199045c9-38fb-4cf5-a8f1-a4674ef944e7" />
 
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 ● Always sanitize user input to avoid injection attacks or crashes.
 
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 <img width="610" height="77" alt="Screenshot 2025-07-19 201006" src="https://github.com/user-attachments/assets/ece15724-7533-409c-ab18-89db8c363d06" />
 
@@ -261,7 +260,7 @@ appointments, etc.
 ● Use lowercase with hyphens.
 
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 
 <img width="363" height="37" alt="Screenshot 2025-07-19 202358" src="https://github.com/user-attachments/assets/de9156ed-241f-431c-b67f-4dbbcaba221e" />
@@ -275,7 +274,7 @@ appointments, etc.
 ● Use meaningful names everywhere.
 
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 
 <img width="471" height="124" alt="Screenshot 2025-07-19 202514" src="https://github.com/user-attachments/assets/f50685a4-0acd-4530-a539-a3699e3671b7" />
@@ -286,7 +285,7 @@ appointments, etc.
 ● Don’t repeat code — make reusable functions.
 
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 <img width="303" height="125" alt="Screenshot 2025-07-19 202634" src="https://github.com/user-attachments/assets/f3b1cae7-9a72-4fdb-9ff0-e6331ddd7935" />
 
@@ -295,7 +294,7 @@ appointments, etc.
 
 ● Write tests using unittest or pytest.
 
-<h1><u><strong>Example:</strong></u></h1>
+<strong>Example:</strong>
 
 <img width="568" height="139" alt="Screenshot 2025-07-19 202742" src="https://github.com/user-attachments/assets/4f0895fc-b83a-4d89-aaad-c568bfa5070e" />
 
