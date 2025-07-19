@@ -39,5 +39,15 @@
 
 •1 blank line between methods inside a class.
 
+<img width="525" height="175" alt="image" src="https://github.com/user-attachments/assets/2ee1af8e-1ff9-46a6-8755-3392f6e705f9" />
+
+
+<h1><u><strong>4. Line Length  </strong></u></h1>
+
+•Keep lines ≤ 79 characters.
+
+•Use \ or parentheses for long expressions.
+
+
 
 
