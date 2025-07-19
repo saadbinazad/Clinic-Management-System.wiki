@@ -1,7 +1,7 @@
 <h1 align="center"><u><strong>Code Layout</strong></u></h1>
 
 
-<h1><u><strong>1. Indentation <h1><u><strong>
+<h1><u><strong>1. Indentation <h1></u></strong>
 
 • Python uses indentation to define code blocks. 
 
@@ -17,7 +17,7 @@
 <img width="491" height="169" alt="image" src="https://github.com/user-attachments/assets/f97512b5-8060-4690-868e-78d43aad4e16" />
 
 
-<h1><u><strong> 2. Imports <h1><u><strong>
+<h1><u><strong> 2. Imports <h1></u></strong>
 
 • Put imports at the top of the file.  
 
