@@ -1,0 +1,8 @@
+<h2 align="center">📘 <strong>Introduction</strong></h2>
+
+
+# 1. What is Sphinx?
+Sphinx is an open-source documentation generation tool that simplifies the process of creating and maintaining documentation for software projects, libraries, APIs, or any other text-based documentation needs. It's widely favored for its flexibility, extensibility, and compatibility with various markup languages like restructured Text and Markdown.
+## 2. Documentation
+Click [here](Documentation) to view full documentation.
+
