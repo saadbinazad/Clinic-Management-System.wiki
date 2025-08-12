@@ -58,7 +58,6 @@
 | Select Frameworks (Django)   |07/07/2025    | MT, RK, TH, SA, TT         |
 | Meeting Agenda-1             | 10/07/2025   | SA, RK                     |
 | Meeting Minutes-1            | 10/07/2025   | MT, TT                     |
-| Documentation Tool:  Sphinx  | 13/07/2025   | RK                         |
-| Documentation Tool:   pdoc   | 13/07/2025   | SA                         |
+| Documentation Tool:  Sphinx  | 13/07/2025   | RK, SA                     |
 | Coding Standards: Research   | 13/07/2025   |  TH, TT, MT                |
 | Next Meeting                 | 13/07/2025   |    ALL                     |
